@@ -24,7 +24,7 @@ This project uses issued building permits from the City of Vancouver Open Data P
 | | |
 |---|---|
 | Source | City of Vancouver Open Data Portal – *Issued Building Permits* |
-| Link | https://opendata.vancouver.ca/explore/dataset/issued-building-permits/ |
+| Link | https://opendata.vancouver.ca/explore/assets/issued-building-permits/export/ |
 | Raw size | 52,199 permits, 20 columns |
 | After cleaning | 47,438 permits (created 2017–2025), 14 columns |
 | Class balance | 51.2% on time / 48.8% delayed |
