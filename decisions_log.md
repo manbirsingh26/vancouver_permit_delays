@@ -214,8 +214,7 @@ The raw file has 20 columns. Cleaning added 12 new columns before the final sele
 
 - Permits created late in 2025 may still be partly censored (2025 on-time rate: 59%).
 - `type_of_work` is a very strong predictor (on-time rate from 8% for New Building to 92% for Temporary Building); type of work alone already reaches 80% accuracy.
-- The models rely partly on `created_year`, which may reflect changing workloads at the city and may not hold for future years.
 - Predictions and importances describe statistical associations in issued permits, not causes of delay.
 - Only issued permits are included; applications that were withdrawn or are still pending are not in the data.
-- Clustering uses only 22 neighbourhoods and has a moderate silhouette score (0.305).
+- Clustering uses only 22 neighbourhoods.
 
